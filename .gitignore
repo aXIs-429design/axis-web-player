@@ -1,10 +1,18 @@
-# Python caches
+# Python caches & virtual environments
 __pycache__/
 *.py[cod]
+.venv/
+venv/
+*.db
 
-# Streamlit local settings
+# Streamlit local settings & secrets
 .streamlit/config.toml
-# .streamlit/secrets.toml (秘密情報を含める場合は必ず無視)
+.streamlit/secrets.toml
+
+# Local / secret scripts
+.env
+live_export.py
+check_missing.py
 
 # OS generated files
 .DS_Store
