@@ -155,7 +155,7 @@ def _find_url_extract_csv() -> Path | None:
     if not found:
         return None
 
-    url_files = [p for p in found if "url抽出" in p.name.lower()]
+    url_files = [p for p in found if "DB_URL" in p.name.lower()]
     pool = url_files if url_files else found
     pool.sort(key=lambda p: p.stat().st_mtime, reverse=True)
     return pool[0]
